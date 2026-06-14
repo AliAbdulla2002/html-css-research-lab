@@ -5,13 +5,13 @@ PART 1: HTML
 
 1. In your own words, what kind of things can HTML put on a web page?
 
-ANSWER:
+ANSWER: Html put all structure and content its like buliding blocks into the web.
 
 ======================================================================
 
 2. What does HTML stand for?
 
-ANSWER:
+ANSWER: HyperText Markup language.
 
 ======================================================================
 
@@ -19,11 +19,11 @@ ANSWER:
 
 Which tag did you choose?
 
-ANSWER:
+ANSWER: <h1></h1>
 
 What does that tag do?
 
-ANSWER:
+ANSWER: Main or primary heading, and its the bigger one.
 
 ======================================================================
 
@@ -31,7 +31,7 @@ ANSWER:
 
 <p>Hello world!</p>
 
-ANSWER:
+ANSWER: one tag with the its close.
 
 ======================================================================
 
@@ -40,19 +40,19 @@ ANSWER:
 
 <h1>Welcome to my website</h1>
 
-ANSWER:
+ANSWER: This is the tage: <h1></h1>, and the content is: Welcome to my website.
 
 ======================================================================
 
 6. How does a closing tag differ from an opening tag?
 
-ANSWER:
+ANSWER: The opining tags to start content and the closing tage should stopped to the line of content.
 
 ======================================================================
 
 7. What is the difference between a tag and an element
 
-ANSWER:
+ANSWER: HTML tags used to start and end of component, HTML element for founctional components.
 
 ======================================================================
 
@@ -60,20 +60,20 @@ PART 2: CSS
 
 8. In your own words, what is the main job of CSS?
 
-ANSWER:
+ANSWER: To style the Html and website. 
 
 ======================================================================
 
 9. What does CSS stand for?
 
 
-ANSWER:
+ANSWER: Cascading Style Sheets.
 
 ======================================================================
 
 10. A developer can put CSS in a separate CSS file.  Why might this be helpful when building a website?
 
-ANSWER:
+ANSWER: Yes the developer can use separate, To Improve work and loading performance.
 
 ======================================================================
 
@@ -81,13 +81,13 @@ PART 3: JAVASCRIPT CONNECTION
 
 11. In your own words, what can JavaScript do?
 
-ANSWER:
+ANSWER: The JavaScript use to can interactive the users with the website.
 
 ======================================================================
 
 12. Are JavaScript and Java the same language?
 
-ANSWER:
+ANSWER: When we learnd at University is not the same languge.
 
 ======================================================================
 
